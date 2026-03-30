@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>English Grammar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f5f7fa;
+        }
+
+        /* Header */
+        .header {
+            padding: 10px 15px;
+            background: #4da6ff;
+            color: white;
+
+            display: flex;
+            flex-wrap: wrap;        /* allow multiple rows */
+            gap: 8px;               /* space between buttons */
+            justify-content: center;
+        }
+
+        /* Buttons: 2 vertical columns */
+        button {
+            padding: 10px 12px;
+            border: none;
+            border-radius: 6px;
+            background: white;
+            color: #4da6ff;
+            font-weight: bold;
+            cursor: pointer;
+            flex: 1 1 45%;          /* 2 columns (~45% width each) */
+            min-width: 120px;        /* avoid super narrow buttons */
+            text-align: center;
+        }
+
+        button:hover {
+            background: #e6f2ff;
+        }
+
+        /* iframe full height below header */
+        iframe {
+            width: 100%;
+            height: calc(100vh - 160px); /* adjust for header height */
+            border: none;
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <button onclick="loadPage('file:///android_asset/noun2.html')">Noun</button>
+    <button onclick="loadPage('file:///android_asset/group2.html')">Group Verb</button>
+    <button onclick="loadPage('file:///android_asset/correction2.html')">Correction</button>
+    <button onclick="loadPage('file:///android_asset/correction2.html')">Redundancy</button>
+    <button onclick="loadPage('file:///android_asset/verb2.html')">Right form of verbs</button>
+    <button onclick="loadPage('file:///android_asset/correction2.html')">Dangling Modifiers</button>
+    <button onclick="loadPage('file:///android_asset/correction2.html')">Appropriate Preposition</button>
+</div>
+
+<iframe id="contentFrame" src="file:///android_asset/verb2.html"></iframe>
+
+<script>
+    function loadPage(page) {
+        document.getElementById("contentFrame").src = page;
+    }
+</script>
+
+</body>
+</html>

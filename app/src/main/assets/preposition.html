@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Prepositions</title>
+    <style>
+        :root {
+          --primary: #1e3a8a;
+          --accent: #0ea5e9;
+          --bg: #f1f5f9;
+          --card: #ffffff;
+          --text: #1e293b;
+          --success: #10b981;
+          --warning: #f59e0b;
+        }
+
+        body {
+          margin: 0;
+          font-family: 'Segoe UI', Roboto, 'Kalpurush', sans-serif;
+          background-color: var(--bg);
+          color: var(--text);
+          line-height: 1.6;
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+        header {
+          background: linear-gradient(135deg, var(--primary), var(--accent));
+          color: white;
+          padding: 40px 20px;
+          text-align: center;
+          border-radius: 0 0 30px 30px;
+          box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+          margin-bottom: 30px;
+        }
+
+        .card {
+          background: var(--card);
+          border-radius: 18px;
+          padding: 25px;
+          margin-bottom: 30px;
+          box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+          border: 1px solid #e2e8f0;
+        }
+
+        h2 { color: var(--primary); border-left: 5px solid var(--accent); padding-left: 15px; font-size: 1.5rem; margin-bottom: 20px; }
+        h3 { color: var(--accent); margin-top: 25px; font-size: 1.2rem; display: flex; align-items: center; gap: 8px; }
+
+        .meaning-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+          gap: 12px;
+          margin: 20px 0;
+        }
+
+        .meaning-item {
+          background: #f8fafc;
+          padding: 10px;
+          border-radius: 10px;
+          font-size: 0.95rem;
+          border: 1px solid #e2e8f0;
+          transition: 0.3s;
+        }
+        .meaning-item:hover { background: #e0f2fe; border-color: var(--accent); }
+        .meaning-item b { color: var(--primary); }
+
+        .example-card {
+          background: #f8fafc;
+          border-radius: 12px;
+          padding: 15px;
+          margin: 15px 0;
+          border: 1px solid #edf2f7;
+        }
+        .eng-row { font-weight: 700; color: #1d4ed8; font-size: 1.05rem; display: block; }
+        .bn-row { font-size: 0.95rem; color: #475569; display: block; margin: 4px 0; }
+        .explain-box {
+          font-size: 0.85rem;
+          color: #065f46;
+          background: #ecfdf5;
+          padding: 8px 12px;
+          border-radius: 6px;
+          margin-top: 10px;
+          border-left: 3px solid var(--success);
+        }
+
+        .table-wrapper { overflow-x: auto; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; background: white; }
+        th, td { padding: 12px; border: 1px solid #e2e8f0; text-align: left; font-size: 0.9rem; }
+        th { background: #f1f5f9; color: var(--primary); }
+
+        .note-highlight {
+          background: #fffbeb;
+          border-left: 4px solid var(--warning);
+          padding: 15px;
+          border-radius: 8px;
+          margin: 20px 0;
+          font-size: 0.95rem;
+        }
+
+        footer { text-align: center; padding: 40px; color: #64748b; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Prepositions</h1>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <p>Preposition-এর সঠিক ব্যবহারের জন্য অর্থ জানা আবশ্যিক:</p>
+        <div class="meaning-grid">
+            <div class="meaning-item"><b>To</b> – প্রতি / দিকে</div>
+            <div class="meaning-item"><b>Of</b> – এর</div>
+            <div class="meaning-item"><b>In</b> – মধ্যে</div>
+            <div class="meaning-item"><b>With</b> – সঙ্গে</div>
+            <div class="meaning-item"><b>For</b> – জন্য</div>
+            <div class="meaning-item"><b>Into</b> – ভিতরে</div>
+            <div class="meaning-item"><b>About</b> – সম্পর্কে</div>
+            <div class="meaning-item"><b>Between</b> – দুইয়ের মধ্যে</div>
+            <div class="meaning-item"><b>From</b> – থেকে</div>
+            <div class="meaning-item"><b>Before</b> – আগে</div>
+            <div class="meaning-item"><b>After</b> – পরে</div>
+            <div class="meaning-item"><b>Beside</b> – পাশে</div>
+            <div class="meaning-item"><b>Under</b> – নিচে</div>
+            <div class="meaning-item"><b>Since</b> – থেকে</div>
+            <div class="meaning-item"><b>Above</b> – উপরে</div>
+            <div class="meaning-item"><b>Across</b> – পারাপার</div>
+        </div>
+    </section>
+
+    <section class="card">
+        <div class="note-highlight">
+            Preposition সাধারণত তিনটি ক্ষেত্রে কাজ করে: <b>Location, Time & Movement</b>.
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <tr><th>Location (স্থান)</th><th>Time (সময়)</th><th>Movement (গতি)</th></tr>
+                <tr><td>above, behind, bellow, beside, between, in, in front of, near, on, over, through</td><td>after, before, by, during, from, on, since, through, to, until, upon</td><td>across, against, around, away from, down, form, into, off, on, towards, up</td></tr>
+            </table>
+        </div>
+
+        <h3>1. Place Prepositions (স্থান নির্দেশক)</h3>
+
+        <div class="example-card">
+            <span class="eng-row">The toys are in the box.</span>
+            <span class="bn-row">খেলনাগুলো বাক্সের ভিতরে আছে।</span>
+            <div class="explain-box"><b>Explanation:</b> এখানে 'In' ব্যবহৃত হয়েছে কারণ খেলনাগুলো একটি সীমাবদ্ধ জায়গার (box) ভেতরে আছে।</div>
+        </div>
+
+        <div class="example-card">
+            <span class="eng-row">The book is on the box.</span>
+            <span class="bn-row">বইটি বাক্সের উপর আছে।</span>
+            <div class="explain-box"><b>Explanation:</b> যখন কোনো বস্তু অন্য কিছুর ওপর লেগে বা স্পর্শ করে থাকে, তখন 'On' বসে।</div>
+        </div>
+
+        <div class="example-card">
+            <span class="eng-row">The ball is between the boxes.</span>
+            <span class="bn-row">বলটি দুই বাক্সের মাঝখানে আছে।</span>
+            <div class="explain-box"><b>Explanation:</b> ঠিক দুটি জিনিসের মাঝখানে কোনো কিছু বোঝালে 'Between' বসে।</div>
+        </div>
+
+        <div class="example-card">
+            <span class="eng-row">The picture is above the box.</span>
+            <span class="bn-row">ছবিটি বাক্সের উপরে আছে।</span>
+            <div class="explain-box"><b>Explanation:</b> 'Above' ব্যবহৃত হয় যখন কোনো কিছু অন্যটির ওপরে থাকে কিন্তু স্পর্শ করে থাকে না।</div>
+        </div>
+
+        <h3>2. Time Prepositions (AT, ON, IN)</h3>
+        <div class="example-card">
+            <span class="eng-row">He will arrive at 5 pm.</span>
+            <span class="bn-row">সে বিকেল ৫টায় আসবে।</span>
+            <div class="explain-box"><b>Explanation:</b> নির্দিষ্ট সময় বা ঘণ্টার আগে সবসময় 'At' বসে।</div>
+        </div>
+
+        <div class="example-card">
+            <span class="eng-row">She was born on Friday.</span>
+            <span class="bn-row">সে শুক্রবার জন্মেছিল।</span>
+            <div class="explain-box"><b>Explanation:</b> দিনের নাম বা নির্দিষ্ট তারিখের আগে 'On' ব্যবহৃত হয়।</div>
+        </div>
+
+        <div class="example-card">
+            <span class="eng-row">He was born in 1970.</span>
+            <span class="bn-row">সে ১৯৭০ সালে জন্মেছিল।</span>
+            <div class="explain-box"><b>Explanation:</b> বছর বা মাসের মতো দীর্ঘ সময়ের আগে 'In' বসে।</div>
+        </div>
+
+        <div class="note-highlight">
+            <strong>Quick Reference:</strong><br>
+            • <b>IN:</b> In the morning, In October, In Winter, In 2026.<br>
+            • <b>AT:</b> At night, At noon, At midnight, At 7 o'clock.<br>
+            • <b>ON:</b> On Monday, On my birthday, On Christmas Day.
+        </div>
+
+        <h3>3. Prepositions of Movement (গতি নির্দেশক)</h3>
+
+        <div class="example-card">
+            <span class="eng-row">The mouse jumped out of the box.</span>
+            <span class="bn-row">ইঁদুরটি বাক্সের ভেতর থেকে লাফ দিয়ে বাইরে গেল।</span>
+            <div class="explain-box"><b>Explanation:</b> ভেতর থেকে বাইরের দিকে আসার গতি বোঝাতে 'Out of' বসে।</div>
+        </div>
+
+        <div class="example-card">
+            <span class="eng-row">The cat went into the box.</span>
+            <span class="bn-row">বিড়ালটি বাক্সের ভিতরে ঢুকল।</span>
+            <div class="explain-box"><b>Explanation:</b> বাইরে থেকে ভেতরের দিকে প্রবেশের গতি বোঝালে 'Into' বসে।</div>
+        </div>
+
+        <div class="example-card">
+            <span class="eng-row">The ball flew over the box.</span>
+            <span class="bn-row">বলটি বাক্সের উপর দিয়ে উড়ে গেল।</span>
+            <div class="explain-box"><b>Explanation:</b> একপাশ থেকে অন্যপাশে কোনো কিছুর ওপর দিয়ে স্পর্শহীনভাবে অতিক্রম করা বোঝালে 'Over' বসে।</div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Rules & Comparisons</h2>
+
+        <h3>1. By vs With</h3>
+        <div class="example-card">
+            <span class="eng-row">The snake was killed by him with a stick.</span>
+            <span class="bn-row">সাপটি তার দ্বারা এই লাঠি দিয়ে মারা হয়েছিল।</span>
+            <div class="explain-box"><b>Explanation:</b> 'By' ব্যবহৃত হয় ব্যক্তির ক্ষেত্রে (him), আর 'With' ব্যবহৃত হয় কোনো যন্ত্র বা উপকরণের ক্ষেত্রে (stick)।</div>
+        </div>
+
+        <h3>2. Between vs Among</h3>
+        <div class="example-card">
+            <span class="eng-row">Divide the fruits between the two brothers.</span>
+            <span class="bn-row">ফল দুটি ভাইয়ের মধ্যে ভাগ করো।</span>
+            <div class="explain-box"><b>Explanation:</b> ঠিক দুইজনের মধ্যে হলে 'Between' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">Distribute the tiffins among all the students.</span>
+            <span class="bn-row">টিফিন সব ছাত্রছাত্রীদের মধ্যে বিতরণ করো।</span>
+            <div class="explain-box"><b>Explanation:</b> দুইয়ের অধিক (অনেকের) মধ্যে হলে 'Among' বসে।</div>
+        </div>
+
+        <h3>3. Since vs For</h3>
+        <div class="example-card">
+            <span class="eng-row">It has been raining since Friday.</span>
+            <span class="bn-row">শুক্রবার থেকে বৃষ্টি হচ্ছে।</span>
+            <div class="explain-box"><b>Explanation:</b> নির্দিষ্ট শুরুর সময় (Point of time) বোঝাতে 'Since' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">It has been raining for a long time.</span>
+            <span class="bn-row">অনেকক্ষণ ধরে বৃষ্টি হচ্ছে।</span>
+            <div class="explain-box"><b>Explanation:</b> মোট সময়কাল (Period of time) বোঝাতে 'For' বসে।</div>
+        </div>
+
+        <h3>4. Beside vs Besides</h3>
+        <div class="example-card">
+            <span class="eng-row">She sat beside me.</span>
+            <span class="bn-row">সে আমার পাশে বসেছিল।</span>
+            <div class="explain-box"><b>Explanation:</b> 'Beside' মানে হলো পাশে বসা বা অবস্থান করা।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">Besides apple, I like grapes.</span>
+            <span class="bn-row">আপেলের পাশাপাশি আমি আঙুরও পছন্দ করি।</span>
+            <div class="explain-box"><b>Explanation:</b> 'Besides' মানে হলো 'অতিরিক্ত' বা 'ছাড়াও'।</div>
+        </div>
+
+        <h3>5. On vs Above vs Over</h3>
+        <div class="example-card">
+            <span class="eng-row">The pen is on the table.</span>
+            <span class="bn-row">কলমটি টেবিলের উপরে আছে।</span>
+            <div class="explain-box"><b>Explanation:</b> স্পর্শ করে ওপরে থাকলে 'On' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">The fan is over my head.</span>
+            <span class="bn-row">ফ্যানটি আমার মাথার উপরে আছে।</span>
+            <div class="explain-box"><b>Explanation:</b> সরাসরি ওপরে কিন্তু স্পর্শহীন হলে 'Over' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">The sky is above us.</span>
+            <span class="bn-row">আকাশ আমাদের উপরে।</span>
+            <div class="explain-box"><b>Explanation:</b> অনেক উঁচুতে বা স্তরের উপরে হলে 'Above' বসে।</div>
+        </div>
+
+        <h3>8. Along vs Across</h3>
+        <div class="example-card">
+            <span class="eng-row">We walked along the path.</span>
+            <span class="bn-row">আমরা রাস্তা বরাবর হাঁটলাম।</span>
+            <div class="explain-box"><b>Explanation:</b> কোনো কিছুর সমান্তরালভাবে চলা বোঝালে 'Along' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">He swam across the river.</span>
+            <span class="bn-row">সে সাঁতরে নদী পার হলো।</span>
+            <div class="explain-box"><b>Explanation:</b> একপাশ থেকে অন্যপাশে আড়াআড়ি পার হওয়া বোঝালে 'Across' বসে।</div>
+        </div>
+
+        <h3>9. Below vs Under</h3>
+        <div class="example-card">
+            <span class="eng-row">The boat is under the bridge.</span>
+            <span class="bn-row">নৌকাটি ব্রিজের নিচে।</span>
+            <div class="explain-box"><b>Explanation:</b> সরাসরি নিচে অবস্থান বোঝালে 'Under' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">The temperature is below zero.</span>
+            <span class="bn-row">তাপমাত্রা শূন্যের নিচে।</span>
+            <div class="explain-box"><b>Explanation:</b> কোনো মাপকাঠি বা লেভেলের নিচে বোঝালে 'Below' বসে।</div>
+        </div>
+
+        <h3>10. Through vs Throughout</h3>
+        <div class="example-card">
+            <span class="eng-row">They drove through the forest.</span>
+            <span class="bn-row">তারা বনের মধ্য দিয়ে গাড়ি চালিয়ে গেল।</span>
+            <div class="explain-box"><b>Explanation:</b> কোনো কিছুর ভেতর দিয়ে অতিক্রম করা বোঝালে 'Through' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">He was happy throughout his life.</span>
+            <span class="bn-row">সে তার সারা জীবন ধরে সুখী ছিল।</span>
+            <div class="explain-box"><b>Explanation:</b> পুরো সময় বা পুরো এলাকা জুড়ে বোঝালে 'Throughout' বসে।</div>
+        </div>
+
+        <h3>11. Toward vs To</h3>
+        <div class="example-card">
+            <span class="eng-row">I am going to school.</span>
+            <span class="bn-row">আমি স্কুলে যাচ্ছি।</span>
+            <div class="explain-box"><b>Explanation:</b> গন্তব্য নিশ্চিত হলে 'To' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">I am walking toward the park.</span>
+            <span class="bn-row">আমি পার্কের দিকে হাঁটছি।</span>
+            <div class="explain-box"><b>Explanation:</b> শুধুমাত্র দিক বোঝালে (গন্তব্য নিশ্চিত নয়) 'Toward' বসে।</div>
+        </div>
+
+        <h3>12. Within vs In</h3>
+        <div class="example-card">
+            <span class="eng-row">The work will be done in a week.</span>
+            <span class="bn-row">কাজটি এক সপ্তাহের মধ্যে হবে।</span>
+            <div class="explain-box"><b>Explanation:</b> নির্দিষ্ট সময়ের শেষ মুহূর্ত পর্যন্ত বোঝালে 'In' বসে।</div>
+        </div>
+        <div class="example-card">
+            <span class="eng-row">The work will be done within a week.</span>
+            <span class="bn-row">কাজটি এক সপ্তাহের আগেই শেষ হবে।</span>
+            <div class="explain-box"><b>Explanation:</b> নির্দিষ্ট সময়ের সীমার ভেতরে যেকোনো সময় বোঝালে 'Within' বসে।</div>
+        </div>
+    </section>
+
+</div>
+</body>
+</html>

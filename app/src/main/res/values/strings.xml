@@ -1,0 +1,40 @@
+<resources>
+    <string name="Age_BMI">আপনি Age এবং BMI হিসাব করতে পারবেন।\nশুধু যেটা হিসাব করতে চান, সেটি সিলেক্ট করুন।</string>
+    <string name="app_name">English Grammer Plus</string>
+    <string name="drawer_open">Open Drawer</string>
+    <string name="drawer_close">Close Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="about_us_title">About Us</string>
+    <string name="about_us_content">Welcome to English Grammar Plus, your one-stop solution for mastering English Grammar! We are a passionate team of experienced English teachers and language enthusiasts dedicated to helping learners improve their grammar skills, whether they’re just starting out or preparing for competitive exams. Our mission is to make English Grammar easy, accessible, and engaging for everyone.</string>
+    <string name="what_we_offer_title">What We Offer</string>
+    <string name="comprehensive_lessons_title">Comprehensive Lessons:</string>
+    <string name="comprehensive_lessons_content">Covering basic grammar concepts to advanced topics, including admission grammar rules.</string>
+    <string name="teacher_expertise_title">Teacher Expertise:</string>
+    <string name="teacher_expertise_content">Our content is carefully crafted by a team of seasoned educators with years of teaching experience.</string>
+    <string name="affordable_premium_content_title">Affordable Premium Content:</string>
+    <string name="affordable_premium_content_content">Soon, we will offer premium content at a minimal cost to help you dive deeper into grammar mastery without breaking the bank.</string>
+    <string name="why_choose_us_title">Why Choose Us?</string>
+    <string name="why_choose_us_content">Interactive and user-friendly design.\nQuality content backed by expertise.\nContinuous updates and new lessons to keep you ahead.\nAffordable learning solutions for everyone.</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="offline_icon">Offline Icon</string>
+    <string name="offline_contents">Offline Contents</string>
+    <string name="grammar_lessons">Grammar Lessons</string>
+    <string name="topic_wise_exam">Topic-wise Exam</string>
+    <string name="online_icon">Online Icon</string>
+    <string name="online_contents">Online Contents</string>
+    <string name="monthly_mcq_exam">➤ Monthly MCQ Exam</string>
+    <string name="weekly_mcq_exam">➤ Weekly MCQ Exam</string>
+    <string name="exclusive">Exclusive</string>
+    <string name="exclusive_icon">Exclusive Icon</string>
+    <string name="bcs_english_mcq">➤ BCS English MCQ</string>
+    <string name="university_english_mcq">➤ University English MCQ</string>
+    <string name="_10_competitive_exam_contents">10 Competitive Exam Contents</string>
+
+    <string-array name="options">
+        <item>Select One</item>
+        <item>BMI Calculator</item>
+        <item>Age Calculator</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noun Classification - Learning App</title>
+    <style>
+        :root {
+            --primary-navy: #1a365d;
+            --accent-teal: #2d3748;
+            --light-blue: #ebf8ff;
+            --border-blue: #bee3f8;
+            --text-dark: #2d3748;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f7fafc;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 0;
+            background: var(--primary-navy);
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h1 { margin: 0; font-size: 1.8rem; }
+
+        .noun-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid var(--border-blue);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .noun-title {
+            color: var(--primary-navy);
+            border-bottom: 2px solid var(--border-blue);
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .definition-section {
+            margin: 15px 0;
+        }
+
+        .section-label {
+            font-weight: bold;
+            color: var(--accent-teal);
+            display: block;
+            margin-bottom: 5px;
+            text-decoration: underline;
+        }
+
+        .example-group {
+            margin-top: 20px;
+        }
+
+        .example-item {
+            background: var(--light-blue);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 5px solid var(--primary-navy);
+        }
+
+        .eng-text {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .bn-text {
+            color: #4a5568;
+            display: block;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .explanation {
+            color: #2b6cb0;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Classification of Nouns</h1>
+    </header>
+
+    <div class="noun-card">
+        <h2 class="noun-title">1. Proper Noun (নামবাচক বিশেষ্য)</h2>
+        <div class="definition-section">
+            <span class="section-label">সংজ্ঞা:</span>
+            যে Noun দ্বারা কোনো নির্দিষ্ট ব্যক্তি, স্থান, দেশ, নদী, প্রতিষ্ঠান বা বিশেষ নাম বোঝানো হয়, তাকে Proper Noun বলে।
+        </div>
+
+        <div class="example-group">
+            <span class="section-label">Examples:</span>
+            <div class="example-item">
+                <span class="eng-text">Rafi studies in college.</span>
+                <span class="bn-text">(রাফি কলেজে পড়ে।)</span>
+                <span class="explanation">→ Rafi একটি নির্দিষ্ট ব্যক্তির নাম।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Sylhet is famous for tea gardens.</span>
+                <span class="bn-text">(সিলেট চা বাগানের জন্য বিখ্যাত।)</span>
+                <span class="explanation">→ Sylhet একটি নির্দিষ্ট শহরের নাম।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Japan is an advanced country.</span>
+                <span class="bn-text">(জাপান একটি উন্নত দেশ।)</span>
+                <span class="explanation">→ Japan নির্দিষ্ট দেশের নাম।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Facebook connects people worldwide.</span>
+                <span class="bn-text">(ফেসবুক সারা বিশ্বের মানুষকে যুক্ত করে।)</span>
+                <span class="explanation">→ Facebook একটি নির্দিষ্ট প্রতিষ্ঠানের নাম।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="noun-card">
+        <h2 class="noun-title">2. Common Noun (জাতিবাচক বিশেষ্য)</h2>
+        <div class="definition-section">
+            <span class="section-label">সংজ্ঞা:</span>
+            যে Noun দ্বারা সাধারণভাবে ব্যক্তি, প্রাণী, বস্তু বা স্থানের নাম বোঝানো হয়, তাকে Common Noun বলে।
+        </div>
+
+        <div class="example-group">
+            <span class="section-label">Examples:</span>
+            <div class="example-item">
+                <span class="eng-text">The student asked a question.</span>
+                <span class="bn-text">(ছাত্রটি একটি প্রশ্ন করেছে।)</span>
+                <span class="explanation">→ student সাধারণ ব্যক্তি বোঝায়।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">A cat is sitting on the roof.</span>
+                <span class="bn-text">(একটি বিড়াল ছাদে বসে আছে।)</span>
+                <span class="explanation">→ cat সাধারণ প্রাণী বোঝায়।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">She bought a bag.</span>
+                <span class="bn-text">(সে একটি ব্যাগ কিনেছে।)</span>
+                <span class="explanation">→ bag একটি সাধারণ বস্তু।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">They live near a river.</span>
+                <span class="bn-text">(তারা একটি নদীর কাছে থাকে।)</span>
+                <span class="explanation">→ river সাধারণ স্থান বোঝায়।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="noun-card">
+        <h2 class="noun-title">3. Collective Noun (সমষ্টিবাচক বিশেষ্য)</h2>
+        <div class="definition-section">
+            <span class="section-label">সংজ্ঞা:</span>
+            যে Noun দ্বারা একাধিক ব্যক্তি, প্রাণী বা বস্তুর দল বা সমষ্টি বোঝানো হয়, তাকে Collective Noun বলে।
+        </div>
+
+        <div class="example-group">
+            <span class="section-label">Examples:</span>
+            <div class="example-item">
+                <span class="eng-text">The team won the match.</span>
+                <span class="bn-text">(দলটি ম্যাচ জিতেছে।)</span>
+                <span class="explanation">→ team খেলোয়াড়দের সমষ্টি বোঝায়।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">A group of tourists arrived.</span>
+                <span class="bn-text">(একদল পর্যটক এসেছে।)</span>
+                <span class="explanation">→ group কয়েকজন মানুষের দল।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">The army protects the country.</span>
+                <span class="bn-text">(সেনাবাহিনী দেশ রক্ষা করে।)</span>
+                <span class="explanation">→ army সৈনিকদের সমষ্টি।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">The library staff is helpful.</span>
+                <span class="bn-text">(লাইব্রেরির কর্মীরা সহায়ক।)</span>
+                <span class="explanation">→ staff কর্মীদের দল বোঝায়।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="noun-card">
+        <h2 class="noun-title">4. Material Noun (বস্তুবাচক বিশেষ্য)</h2>
+        <div class="definition-section">
+            <span class="section-label">সংজ্ঞা:</span>
+            যে Noun দ্বারা কোনো পদার্থ বা বস্তু বোঝানো হয়, যা দিয়ে অন্য জিনিস তৈরি করা যায়, তাকে Material Noun বলে।
+        </div>
+
+        <div class="example-group">
+            <span class="section-label">Examples:</span>
+            <div class="example-item">
+                <span class="eng-text">The table is made of iron.</span>
+                <span class="bn-text">(টেবিলটি লোহার তৈরি।)</span>
+                <span class="explanation">→ iron একটি পদার্থ।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">The necklace is made of pearl.</span>
+                <span class="bn-text">(হারটি মুক্তার তৈরি।)</span>
+                <span class="explanation">→ pearl একটি বস্তু।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Cotton is used to make clothes.</span>
+                <span class="bn-text">(কাপড় তৈরিতে তুলা ব্যবহৃত হয়।)</span>
+                <span class="explanation">→ cotton একটি প্রাকৃতিক পদার্থ।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Water is essential for life.</span>
+                <span class="bn-text">(পানি জীবনের জন্য অপরিহার্য।)</span>
+                <span class="explanation">→ water একটি তরল পদার্থ।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="noun-card">
+        <h2 class="noun-title">5. Abstract Noun (গুণবাচক বিশেষ্য)</h2>
+        <div class="definition-section">
+            <span class="section-label">সংজ্ঞা:</span>
+            যে Noun দ্বারা গুণ, অবস্থা, অনুভূতি বা ধারণা বোঝানো হয়, যা দেখা বা স্পর্শ করা যায় না, তাকে Abstract Noun বলে।
+        </div>
+
+        <div class="example-group">
+            <span class="section-label">Examples:</span>
+            <div class="example-item">
+                <span class="eng-text">Honour is more valuable than money.</span>
+                <span class="bn-text">(সম্মান টাকার চেয়ে বেশি মূল্যবান।)</span>
+                <span class="explanation">→ honour একটি গুণ।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">She spoke with confidence.</span>
+                <span class="bn-text">(সে আত্মবিশ্বাসের সাথে কথা বলেছে।)</span>
+                <span class="explanation">→ confidence একটি অনুভূতি।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Childhood is a happy time.</span>
+                <span class="bn-text">(শৈশব একটি সুখের সময়।)</span>
+                <span class="explanation">→ childhood একটি অবস্থা।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Truth always wins.</span>
+                <span class="bn-text">(সত্য সবসময় জয়ী হয়।)</span>
+                <span class="explanation">→ truth একটি ধারণা।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="noun-card">
+        <h2 class="noun-title">6. Countable Noun (গণনযোগ্য বিশেষ্য)</h2>
+        <div class="definition-section">
+            <span class="section-label">সংজ্ঞা:</span>
+            যেসব Noun সংখ্যা দিয়ে গোনা যায় এবং যাদের singular ও plural রূপ আছে, সেগুলোকে Countable Noun বলে।
+        </div>
+
+        <div class="example-group">
+            <span class="section-label">Examples:</span>
+            <div class="example-item">
+                <span class="eng-text">I bought five books.</span>
+                <span class="bn-text">(আমি পাঁচটি বই কিনেছি।)</span>
+                <span class="explanation">→ books গোনা যায়।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">There are two fans in the room.</span>
+                <span class="bn-text">(ঘরে দুটি ফ্যান আছে।)</span>
+                <span class="explanation">→ fans সংখ্যা দিয়ে গণনা করা যায়।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">She owns four bags.</span>
+                <span class="bn-text">(তার চারটি ব্যাগ আছে।)</span>
+                <span class="explanation">→ bags গণনযোগ্য।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">We saw many cars on the road.</span>
+                <span class="bn-text">(আমরা রাস্তায় অনেক গাড়ি দেখেছি।)</span>
+                <span class="explanation">→ cars গোনা যায়।</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="noun-card">
+        <h2 class="noun-title">7. Uncountable Noun (অগণনীয় বিশেষ্য)</h2>
+        <div class="definition-section">
+            <span class="section-label">সংজ্ঞা:</span>
+            যেসব Noun সংখ্যা দিয়ে গোনা যায় না, বরং পরিমাণ বা অনুভূতির মাধ্যমে বোঝানো হয়, সেগুলোকে Uncountable Noun বলে।
+        </div>
+
+        <div class="example-group">
+            <span class="section-label">Examples:</span>
+            <div class="example-item">
+                <span class="eng-text">Tea is very popular here.</span>
+                <span class="bn-text">(এখানে চা খুব জনপ্রিয়।)</span>
+                <span class="explanation">→ tea গোনা যায় না।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">She has little experience.</span>
+                <span class="bn-text">(তার অল্প অভিজ্ঞতা আছে।)</span>
+                <span class="explanation">→ experience অনুভব করা যায়, গোনা যায় না।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Sand is everywhere on the beach.</span>
+                <span class="bn-text">(সৈকতে সর্বত্র বালি।)</span>
+                <span class="explanation">→ sand অগণনীয়।</span>
+            </div>
+            <div class="example-item">
+                <span class="eng-text">Furniture is expensive.</span>
+                <span class="bn-text">(আসবাবপত্র দামী।)</span>
+                <span class="explanation">→ furniture গোনা যায় না।</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

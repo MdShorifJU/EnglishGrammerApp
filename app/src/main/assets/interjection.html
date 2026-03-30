@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --secondary: #0ea5e9;
+            --bg: #f8fafc;
+            --text-main: #1e293b;
+            --text-sub: #475569;
+            --accent: #f59e0b;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .content { padding: 30px; }
+
+        .definition {
+            background: #f1f5f9;
+            padding: 20px;
+            border-left: 6px solid var(--primary);
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            margin-bottom: 35px;
+            border-bottom: 1px solid #f1f5f9;
+            padding-bottom: 20px;
+        }
+
+        .type-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .explanation-box {
+            background: #fffbeb;
+            padding: 12px 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+            color: #92400e;
+        }
+
+        .words-container {
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #3730a3;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin: 3px;
+        }
+
+        .example-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .example-item {
+            padding: 12px;
+            background: #fdfdfd;
+            border-left: 3px solid #cbd5e1;
+            border-radius: 4px;
+        }
+
+        .eng { font-weight: 600; display: block; color: #0f172a; }
+        .bn { color: #64748b; font-size: 0.9rem; }
+
+        footer { text-align: center; padding: 20px; color: #94a3b8; font-size: 0.85rem; }
+    </style>
+    <title></title>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Interjection</h1>
+    </div>
+
+    <div class="content">
+        <div class="definition">
+            <strong>Definition (সংজ্ঞা):</strong><br>
+            Interjection হলো এমন একটি part of speech, যা মানুষের হঠাৎ অনুভূতি, প্রতিক্রিয়া বা আবেগ প্রকাশ করে। যেমন—খুশি, দুঃখ, বিস্ময়, প্রশংসা, ব্যথা বা কারো দৃষ্টি আকর্ষণ করা। এটি বাক্যের অন্য শব্দগুলোর সঙ্গে ব্যাকরণগতভাবে সরাসরি যুক্ত থাকে না।
+        </div>
+
+        <h2 style="border-bottom: 2px solid #eee; padding-bottom: 10px;">Classification of Interjection</h2>
+
+        <div class="card">
+            <div class="type-title">1. Interjection of Greeting (সম্ভাষণসূচক)</div>
+            <div class="explanation-box">
+                <strong>Explanation:</strong> কাউকে দেখা হলে বা কথা শুরু করার সময় বন্ধুত্বপূর্ণ শুভেচ্ছা প্রকাশ করতে এসব interjection ব্যবহৃত হয়।
+            </div>
+            <div class="words-container">
+                <strong>Common Words:</strong><br>
+                <span class="tag">Hi!</span> <span class="tag">Hello!</span> <span class="tag">Hey!</span>
+                <span class="tag">Hey there!</span> <span class="tag">Good morning!</span> <span class="tag">Welcome!</span> <span class="tag">Yo!</span>
+            </div>
+            <div class="example-grid">
+                <div class="example-item"><span class="eng">Hi! Long time no see.</span> <span class="bn">(হাই! অনেক দিন পর দেখা।)</span></div>
+                <div class="example-item"><span class="eng">Hello! Can I help you?</span> <span class="bn">(হ্যালো! আমি কি তোমাকে সাহায্য করতে পারি?)</span></div>
+                <div class="example-item"><span class="eng">Hey there! How have you been?</span> <span class="bn">(এই যে! তুমি কেমন আছো?)</span></div>
+                <div class="example-item"><span class="eng">Good morning! Have a nice day.</span> <span class="bn">(সুপ্রভাত! তোমার দিনটা ভালো কাটুক।)</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="type-title">2. Interjection of Joy (আনন্দসূচক)</div>
+            <div class="explanation-box">
+                <strong>Explanation:</strong> খুশির সংবাদ, সাফল্য বা আনন্দময় অনুভূতি প্রকাশ করতে ব্যবহৃত হয়।
+            </div>
+            <div class="words-container">
+                <strong>Common Words:</strong><br>
+                <span class="tag">Hurray!</span> <span class="tag">Wow!</span> <span class="tag">Yay!</span>
+                <span class="tag">Woohoo!</span> <span class="tag">Yippee!</span> <span class="tag">Aha!</span> <span class="tag">Hoorah!</span>
+            </div>
+            <div class="example-grid">
+                <div class="example-item"><span class="eng">Hurray! Our team has won.</span> <span class="bn">(হুরে! আমাদের দল জিতেছে।)</span></div>
+                <div class="example-item"><span class="eng">Wow! That’s unbelievable.</span> <span class="bn">(বাহ! এটা অবিশ্বাস্য।)</span></div>
+                <div class="example-item"><span class="eng">Yay! Exams are finally over.</span> <span class="bn">(ইয়ে! অবশেষে পরীক্ষা শেষ।)</span></div>
+                <div class="example-item"><span class="eng">Aha! Now I understand the trick.</span> <span class="bn">(আহা! এখন আমি কৌশলটি বুঝতে পেরেছি।)</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="type-title">3. Interjection of Approval (প্রশংসাসূচক)</div>
+            <div class="explanation-box">
+                <strong>Explanation:</strong> কারো কাজ বা সাফল্যের প্রতি সমর্থন, বাহবা বা প্রশংসা জানাতে ব্যবহৃত হয়।
+            </div>
+            <div class="words-container">
+                <strong>Common Words:</strong><br>
+                <span class="tag">Bravo!</span> <span class="tag">Well done!</span> <span class="tag">Excellent!</span>
+                <span class="tag">Fantastic!</span> <span class="tag">Splendid!</span> <span class="tag">Brilliant!</span> <span class="tag">Nice!</span>
+            </div>
+            <div class="example-grid">
+                <div class="example-item"><span class="eng">Bravo! Your performance was outstanding.</span> <span class="bn">(ব্রাভো! তোমার পারফরম্যান্স অসাধারণ।)</span></div>
+                <div class="example-item"><span class="eng">Well done! You achieved your goal.</span> <span class="bn">(সাবাশ! তুমি তোমার লক্ষ্য পূরণ করেছো।)</span></div>
+                <div class="example-item"><span class="eng">Brilliant! That was a masterstroke.</span> <span class="bn">(চমৎকার! ওটা ছিল এক অনন্য কাজ।)</span></div>
+                <div class="example-item"><span class="eng">Nice! That was smart thinking.</span> <span class="bn">(ভালো! এটা বুদ্ধিদীপ্ত চিন্তা ছিল।)</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="type-title">4. Interjection of Surprise (বিস্ময়সূচক)</div>
+            <div class="explanation-box">
+                <strong>Explanation:</strong> অপ্রত্যাশিত কোনো ঘটনা বা কথা শুনে হঠাৎ বিস্ময় প্রকাশ করতে ব্যবহৃত হয়।
+            </div>
+            <div class="words-container">
+                <strong>Common Words:</strong><br>
+                <span class="tag">Oh!</span> <span class="tag">What!</span> <span class="tag">Ah!</span>
+                <span class="tag">Really!</span> <span class="tag">My goodness!</span> <span class="tag">Gosh!</span> <span class="tag">Incredible!</span>
+            </div>
+            <div class="example-grid">
+                <div class="example-item"><span class="eng">What! Is this true?</span> <span class="bn">(কি! এটা সত্যি?)</span></div>
+                <div class="example-item"><span class="eng">Gosh! I didn't see that coming.</span> <span class="bn">(হায় খোদা! আমি এটা হতেই দেখিনি।)</span></div>
+                <div class="example-item"><span class="eng">My goodness! Look at the result.</span> <span class="bn">(হায় হায়! ফলাফলটা দেখো।)</span></div>
+                <div class="example-item"><span class="eng">Really! That sounds shocking.</span> <span class="bn">(সত্যি! এটা চমকে দেওয়ার মতো।)</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="type-title">5. Interjection of Grief or Pain (দুঃখ ও ব্যথাসূচক)</div>
+            <div class="explanation-box">
+                <strong>Explanation:</strong> মানসিক কষ্ট, শারীরিক ব্যথা বা দুঃসংবাদ প্রকাশ করতে ব্যবহৃত হয়।
+            </div>
+            <div class="words-container">
+                <strong>Common Words:</strong><br>
+                <span class="tag">Alas!</span> <span class="tag">Oh no!</span> <span class="tag">Ah!</span>
+                <span class="tag">Ouch!</span> <span class="tag">Ugh!</span> <span class="tag">Oops!</span> <span class="tag">Phew!</span>
+            </div>
+            <div class="example-grid">
+                <div class="example-item"><span class="eng">Alas! The hero has fallen.</span> <span class="bn">(হায়! নায়কটি মারা গেছে।)</span></div>
+                <div class="example-item"><span class="eng">Ouch! You stepped on my foot.</span> <span class="bn">(আউচ! তুমি আমার পায়ে পা দিয়েছো।)</span></div>
+                <div class="example-item"><span class="eng">Oops! I dropped the glass.</span> <span class="bn">(ওপস! আমি গ্লাসটি ফেলে দিয়েছি।)</span></div>
+                <div class="example-item"><span class="eng">Ugh! This situation is terrible.</span> <span class="bn">(উঘ! পরিস্থিতিটা ভয়ংকর।)</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="type-title">6. Interjection of Attention (মনোযোগ আকর্ষণমূলক)</div>
+            <div class="explanation-box">
+                <strong>Explanation:</strong> কারো দৃষ্টি আকর্ষণ করা বা কাউকে সতর্ক করার জন্য ব্যবহৃত হয়।
+            </div>
+            <div class="words-container">
+                <strong>Common Words:</strong><br>
+                <span class="tag">Look!</span> <span class="tag">Listen!</span> <span class="tag">Wait!</span>
+                <span class="tag">Hey!</span> <span class="tag">Silence!</span> <span class="tag">Hush!</span> <span class="tag">Shh!</span>
+            </div>
+            <div class="example-grid">
+                <div class="example-item"><span class="eng">Look! The train is leaving.</span> <span class="bn">(দেখো! ট্রেন ছেড়ে দিচ্ছে।)</span></div>
+                <div class="example-item"><span class="eng">Listen! Someone is calling you.</span> <span class="bn">(শোনো! কেউ তোমাকে ডাকছে।)</span></div>
+                <div class="example-item"><span class="eng">Hush! The baby is finally asleep.</span> <span class="bn">(চুপ! বাচ্চাটি অবশেষে ঘুমিয়েছে।)</span></div>
+                <div class="example-item"><span class="eng">Wait! Don’t cross the road now.</span> <span class="bn">(থামো! এখন রাস্তা পার হয়ো না।)</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

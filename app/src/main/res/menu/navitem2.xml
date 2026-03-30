@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main Section -->
+    <group
+        android:id="@+id/group1"
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/home"
+            android:title="Home"
+            android:icon="@drawable/home"
+            android:checkable="true" />
+
+        <item
+            android:id="@+id/privacy"
+            android:title="Privacy Policy"
+            android:icon="@drawable/privacy"
+            android:checkable="true" />
+
+    </group>
+
+    <!-- Info Section -->
+    <group android:id="@+id/group2">
+
+        <item
+            android:id="@+id/communicate"
+            android:title="Contact"
+            android:icon="@drawable/about"
+            android:checkable="false" />
+
+        <item
+            android:id="@+id/aboutMe"
+            android:title="About Developer"
+            android:icon="@drawable/about"
+            android:checkable="false" />
+
+    </group>
+
+</menu>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parts of Speech Learning App</title>
+    <style>
+        :root {
+            --primary-blue: #2563eb;
+            --bg-gray: #f8fafc;
+            --text-dark: #1e293b;
+            --accent-green: #10b981;
+            --white: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-gray);
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px 0;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--primary-blue);
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid var(--primary-blue);
+        }
+
+        h1 { color: var(--primary-blue); margin: 0; }
+        h2 { color: var(--primary-blue); margin-top: 0; border-bottom: 1px solid var(--border-color); padding-bottom: 10px; }
+
+        .section-title {
+            font-weight: bold;
+            color: var(--accent-green);
+            margin-top: 15px;
+            display: block;
+        }
+
+        .definition-box {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+        }
+
+        .easy-note {
+            font-style: italic;
+            color: #64748b;
+            font-size: 0.95em;
+            margin-bottom: 15px;
+        }
+
+        .example-item {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .explanation {
+            color: var(--primary-blue);
+            font-weight: 500;
+            display: block;
+            margin-top: 5px;
+            font-size: 0.9em;
+        }
+
+        strong { color: #000; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Parts of Speech</h1>
+    </header>
+
+    <div class="card">
+        <h2>1. Noun (বিশেষ্য)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Noun হলো এমন শব্দ যা কোনো ব্যক্তি, বস্তু, স্থান, প্রাণী, গুণ বা ধারণার নাম বোঝায়।
+        </div>
+        <div class="easy-note">সহজ কথা: যার নাম আছে, সেটাই Noun।</div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            Rahim is a good student.
+            <span class="explanation">এখানে student = ব্যক্তি -> তাই Noun</span>
+        </div>
+        <div class="example-item">
+            I bought a new phone.
+            <span class="explanation">phone = বস্তু -> Noun</span>
+        </div>
+        <div class="example-item">
+            Dhaka is a big city.
+            <span class="explanation">Dhaka = স্থানের নাম -> Proper Noun</span>
+        </div>
+        <div class="example-item">
+            Honesty is a great quality.
+            <span class="explanation">Honesty = গুণের নাম -> Abstract Noun</span>
+        </div>
+        <div class="example-item">
+            The dog is sleeping.
+            <span class="explanation">dog = প্রাণীর নাম -> Noun</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>2. Pronoun (সর্বনাম)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Pronoun হলো এমন শব্দ যা noun-এর পরিবর্তে ব্যবহার হয়, যাতে একই নাম বারবার বলতে না হয়।
+        </div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            Rahim is my friend. He is honest.
+            <span class="explanation">He = Rahim-এর জায়গায় বসেছে -> Pronoun</span>
+        </div>
+        <div class="example-item">
+            This is my bag. It is heavy.
+            <span class="explanation">It = bag বোঝাচ্ছে -> Pronoun</span>
+        </div>
+        <div class="example-item">
+            They are playing cricket.
+            <span class="explanation">They = people বোঝাচ্ছে -> Pronoun</span>
+        </div>
+        <div class="example-item">
+            You are my best friend.
+            <span class="explanation">You = ব্যক্তি বোঝাচ্ছে -> Pronoun</span>
+        </div>
+        <div class="example-item">
+            Sara lost her pen. She is sad.
+            <span class="explanation">She = Sara-এর বদলে -> Pronoun</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>3. Adjective (বিশেষণ)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Adjective এমন শব্দ যা noun বা pronoun-এর গুণ, সংখ্যা, অবস্থা বা পরিমাণ বোঝায়।
+        </div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            He is a good boy.
+            <span class="explanation">good -> boy-এর গুণ বলছে -> Adjective</span>
+        </div>
+        <div class="example-item">
+            I have two pens.
+            <span class="explanation">two -> সংখ্যা বোঝাচ্ছে -> Adjective</span>
+        </div>
+        <div class="example-item">
+            She has a beautiful face.
+            <span class="explanation">beautiful -> face-এর গুণ -> Adjective</span>
+        </div>
+        <div class="example-item">
+            This is a big house.
+            <span class="explanation">big -> house-এর আকার -> Adjective</span>
+        </div>
+        <div class="example-item">
+            He bought a red shirt.
+            <span class="explanation">red -> রঙ বোঝাচ্ছে -> Adjective</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>4. Verb (ক্রিয়া)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Verb হলো এমন শব্দ যা কোনো কাজ করা, হওয়া বা অবস্থা বোঝায়।
+        </div>
+        <div class="easy-note">Verb ছাড়া বাক্য প্রায় মৃত</div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            He plays football.
+            <span class="explanation">plays = কাজ -> Verb</span>
+        </div>
+        <div class="example-item">
+            She writes a letter.
+            <span class="explanation">writes = কাজ -> Verb</span>
+        </div>
+        <div class="example-item">
+            They are happy.
+            <span class="explanation">are = অবস্থা -> Verb</span>
+        </div>
+        <div class="example-item">
+            The baby is sleeping.
+            <span class="explanation">sleeping = কাজ -> Verb</span>
+        </div>
+        <div class="example-item">
+            Birds fly in the sky.
+            <span class="explanation">fly = কাজ -> Verb</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>5. Adverb (ক্রিয়া বিশেষণ)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Adverb এমন শব্দ যা verb, adjective বা অন্য adverb-কে বর্ণনা করে।
+        </div>
+        <div class="easy-note">সাধারণত বলে: কিভাবে, কখন, কোথায়, কতটা।</div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            He runs fast.
+            <span class="explanation">fast -> runs কিভাবে -> Adverb</span>
+        </div>
+        <div class="example-item">
+            She speaks slowly.
+            <span class="explanation">slowly -> speaks কিভাবে -> Adverb</span>
+        </div>
+        <div class="example-item">
+            I am very happy.
+            <span class="explanation">very -> happy কতটা -> Adverb</span>
+        </div>
+        <div class="example-item">
+            He came yesterday.
+            <span class="explanation">yesterday -> সময় -> Adverb</span>
+        </div>
+        <div class="example-item">
+            She is always punctual.
+            <span class="explanation">always -> সময়ের ঘনত্ব -> Adverb</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>6. Preposition (পদান্বয়ী অব্যয়)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Preposition noun বা pronoun-এর আগে বসে স্থান, সময় বা সম্পর্ক বোঝায়।
+        </div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            The book is on the table.
+            <span class="explanation">on -> অবস্থান -> Preposition</span>
+        </div>
+        <div class="example-item">
+            The cat is under the chair.
+            <span class="explanation">under -> নিচে -> Preposition</span>
+        </div>
+        <div class="example-item">
+            He sat beside me.
+            <span class="explanation">beside -> পাশে -> Preposition</span>
+        </div>
+        <div class="example-item">
+            We met after class.
+            <span class="explanation">after -> সময় -> Preposition</span>
+        </div>
+        <div class="example-item">
+            She is fond of music.
+            <span class="explanation">of -> সম্পর্ক -> Preposition</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>7. Conjunction (সমুচ্চয় অব্যয়)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Conjunction দুটি বা ততোধিক শব্দ বা বাক্যকে যুক্ত করে।
+        </div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            I like tea and coffee.
+            <span class="explanation">and -> যুক্ত করছে -> Conjunction</span>
+        </div>
+        <div class="example-item">
+            He is poor but honest.
+            <span class="explanation">but -> বিপরীত ভাব -> Conjunction</span>
+        </div>
+        <div class="example-item">
+            Work hard or fail.
+            <span class="explanation">or -> বিকল্প -> Conjunction</span>
+        </div>
+        <div class="example-item">
+            I was tired, so I slept.
+            <span class="explanation">so -> ফলাফল -> Conjunction</span>
+        </div>
+        <div class="example-item">
+            Although he is rich, he is kind.
+            <span class="explanation">although -> শর্ত/বিরোধ -> Conjunction</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>8. Interjection (আবেগসূচক অব্যয়)</h2>
+        <span class="section-title">Definition</span>
+        <div class="definition-box">
+            Interjection হঠাৎ আবেগ, বিস্ময় বা অনুভূতি প্রকাশ করে।
+        </div>
+
+        <span class="section-title">Examples</span>
+        <div class="example-item">
+            Wow! What a nice view!
+            <span class="explanation">Wow -> বিস্ময়</span>
+        </div>
+        <div class="example-item">
+            Alas! He failed the exam.
+            <span class="explanation">Alas -> দুঃখ</span>
+        </div>
+        <div class="example-item">
+            Oh! I forgot my book.
+            <span class="explanation">Oh -> হঠাৎ মনে পড়া</span>
+        </div>
+        <div class="example-item">
+            Hurray! We won the match.
+            <span class="explanation">Hurray -> আনন্দ</span>
+        </div>
+        <div class="example-item">
+            Oops! I made a mistake.
+            <span class="explanation">Oops -> ভুল বোঝানো</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

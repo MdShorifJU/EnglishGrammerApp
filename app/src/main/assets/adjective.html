@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adjective Mastery</title>
+    <style>
+        :root {
+            --primary-bg: #f0f4f8;
+            --accent-color: #0056b3;
+            --text-dark: #1a1a1a;
+            --text-light: #505d6b;
+            --card-bg: #ffffff;
+            --success: #28a745;
+            --warning-bg: #fff8e1;
+            --tag-bg: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Kalpurush', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 0;
+        }
+
+        .app-header {
+            background: linear-gradient(135deg, #003366, #005599);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom-left-radius: 25px;
+            border-bottom-right-radius: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .app-header h1 { font-size: 1.5rem; margin-bottom: 5px; }
+
+        .container {
+            padding: 15px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .intro-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            border-left: 6px solid var(--accent-color);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #e1e8ef;
+        }
+
+        .type-title {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .definition-box {
+            background: #f8fafc;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            border: 1px solid #edf2f7;
+        }
+
+        .example-item {
+            border-left: 3px solid var(--success);
+            padding-left: 12px;
+            margin: 12px 0;
+        }
+
+        .en-text {
+            font-weight: bold;
+            color: #d32f2f;
+            display: block;
+        }
+
+        .bn-text {
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+        .logic-box {
+            background: var(--warning-bg);
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            margin-top: 15px;
+            color: #795548;
+        }
+
+        .logic-label {
+            font-weight: bold;
+            color: #5d4037;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .word-tags {
+            margin-top: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .tag {
+            background: var(--tag-bg);
+            color: var(--accent-color);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 4px;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #999;
+            font-size: 0.8rem;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="app-header">
+    <h1>Adjective</h1>
+</div>
+
+<div class="container">
+
+    <div class="intro-card">
+        <p>যে word দ্বারা <b>noun</b> অথবা <b>pronoun</b> এর দোষ, গুণ, অবস্থা, সংখ্যা, পরিমাণ ইত্যাদি প্রকাশ করা হয় তাকে adjective বলে।</p>
+        <div class="example-item">
+            <span class="en-text">Example: The tea is hot.</span>
+            <span class="bn-text">এখানে <span class="highlight">hot</span> শব্দটি চা-এর অবস্থা বোঝাচ্ছে।</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <span class="type-title">1. Descriptive Adjective</span>
+        <div class="definition-box">
+            <b>Definition:</b> Descriptive adjectives describe the quality, state, or attribute of a noun or pronoun.
+            <br>→ এটি noun বা pronoun এর গুণ, অবস্থা, রং, আকার ইত্যাদি বর্ণনা করে।
+        </div>
+
+        <div class="example-item">
+            <span class="en-text">He is a brave soldier.</span>
+            <span class="bn-text">তিনি একজন সাহসী সৈনিক।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">I bought a blue shirt.</span>
+            <span class="bn-text">আমি একটি নীল শার্ট কিনেছি।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">The room is very spacious.</span>
+            <span class="bn-text">ঘরটি খুব প্রশস্ত।</span>
+        </div>
+
+        <div class="logic-box">
+            <span class="logic-label">Explanation:</span>
+            এই adjective গুলো মূলত কোনো ব্যক্তি বা বস্তুর বৈশিষ্ট্য তুলে ধরে। এগুলো ছাড়া আমরা বস্তুটি দেখতে কেমন তা ব্যাখ্যা করতে পারতাম না।
+            <br><strong>Common words:</strong>
+            <div class="word-tags">
+                <span class="tag">Good</span> <span class="tag">Bad</span> <span class="tag">Beautiful</span> <span class="tag">Brave</span> <span class="tag">Red</span> <span class="tag">Small</span> <span class="tag">Tall</span> <span class="tag">Spacious</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <span class="type-title">2. Numeric Adjective</span>
+        <div class="definition-box">
+            <b>Definition:</b> Numeric adjectives indicate the number or order of nouns.
+            <br>→ এই adjective গুলো noun-এর সংখ্যা বা ক্রম (order) বোঝায়।
+        </div>
+
+        <div class="example-item">
+            <span class="en-text">She has ten books.</span>
+            <span class="bn-text">তার দশটি বই আছে।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">Saturday is the first day of the week.</span>
+            <span class="bn-text">শনিবার সপ্তাহের প্রথম দিন।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">Only several people joined the meeting.</span>
+            <span class="bn-text">মাত্র কয়েকজন মানুষ সভায় যোগ দিয়েছিল।</span>
+        </div>
+
+        <div class="logic-box">
+            <span class="logic-label">Explanation:</span>
+            এই শব্দগুলো দিয়ে আমরা জিনিসের সঠিক গণনা বা তাদের পর্যায়ক্রমিক অবস্থান বুঝতে পারি।
+            <br><strong>Common words:</strong>
+            <div class="word-tags">
+                <span class="tag">One</span> <span class="tag">Two</span> <span class="tag">First</span> <span class="tag">Second</span> <span class="tag">Many</span> <span class="tag">Several</span> <span class="tag">Few</span> <span class="tag">All</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <span class="type-title">3. Quantitative Adjective</span>
+        <div class="definition-box">
+            <b>Definition:</b> Quantitative adjectives show the amount or quantity of something (uncountable).
+            <br>→ যা গোনা যায় না (uncountable), কিন্তু পরিমাণ বোঝা যায় এমন noun-এর ক্ষেত্রে এটি বসে।
+        </div>
+
+        <div class="example-item">
+            <span class="en-text">There is little milk in the jug.</span>
+            <span class="bn-text">জগে খুব সামান্য দুধ আছে।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">He showed much patience.</span>
+            <span class="bn-text">সে অনেক ধৈর্য দেখিয়েছিল।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">Do you have any money?</span>
+            <span class="bn-text">তোমার কাছে কি কিছু টাকা আছে?</span>
+        </div>
+
+        <div class="logic-box">
+            <span class="logic-label">Explanation:</span>
+            দুধ, ধৈর্য বা টাকা (সামগ্রিক অর্থে) গুনতি করা অসম্ভব, কিন্তু তাদের পরিমাণ জানানো প্রয়োজন। এসব ক্ষেত্রে এই শব্দগুলো সাহায্য করে।
+            <br><strong>Common words:</strong>
+            <div class="word-tags">
+                <span class="tag">Some</span> <span class="tag">Much</span> <span class="tag">Little</span> <span class="tag">Any</span> <span class="tag">Enough</span> <span class="tag">Half</span> <span class="tag">Whole</span> <span class="tag">Sufficient</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <span class="type-title">4. Demonstrative Adjective</span>
+        <div class="definition-box">
+            <b>Definition:</b> Demonstrative adjectives point out specific nouns.
+            <br>→ এই adjective গুলো কোনো নির্দিষ্ট noun এর দিকে ইশারা বা ইঙ্গিত করে।
+        </div>
+
+        <div class="example-item">
+            <span class="en-text">This house is very old.</span>
+            <span class="bn-text">এই বাড়িটি অনেক পুরনো।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">That tree is huge.</span>
+            <span class="bn-text">ওই গাছটি বিশাল।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">These mangoes are sweet.</span>
+            <span class="bn-text">এই আমগুলো মিষ্টি।</span>
+        </div>
+
+        <div class="logic-box">
+            <span class="logic-label">Explanation:</span>
+            এই শব্দগুলো ব্যবহার করে আমরা অস্পষ্টতা দূর করি এবং নির্দিষ্ট একটি বস্তু বা প্রাণীকে শনাক্ত করি।
+            <br><strong>Common words:</strong>
+            <div class="word-tags">
+                <span class="tag">This</span> <span class="tag">That</span> <span class="tag">These</span> <span class="tag">Those</span> <span class="tag">Such</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <span class="type-title">5. Possessive Adjective</span>
+        <div class="definition-box">
+            <b>Definition:</b> Possessive adjectives show ownership or possession.
+            <br>→ এটি বোঝায় যে noun টি কার বা কার মালিকানাধীন।
+        </div>
+
+        <div class="example-item">
+            <span class="en-text">Our school is famous.</span>
+            <span class="bn-text">আমাদের স্কুলটি বিখ্যাত।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">Is that your laptop?</span>
+            <span class="bn-text">ওটা কি তোমার ল্যাপটপ?</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">The cat licked its paws.</span>
+            <span class="bn-text">বিড়ালটি তার থাবা চাটছিল।</span>
+        </div>
+
+        <div class="logic-box">
+            <span class="logic-label">Explanation:</span>
+            ব্যক্তিগত বা প্রাতিষ্ঠানিক অধিকার (ownership) প্রকাশের জন্য এই শব্দগুলো ব্যবহার করা হয়।
+            <br><strong>Common words:</strong>
+            <div class="word-tags">
+                <span class="tag">My</span> <span class="tag">Your</span> <span class="tag">Our</span> <span class="tag">His</span> <span class="tag">Her</span> <span class="tag">Its</span> <span class="tag">Their</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <span class="type-title">6. Interrogative Adjective</span>
+        <div class="definition-box">
+            <b>Definition:</b> Interrogative adjectives are used with nouns to ask questions.
+            <br>→ noun-এর সাথে প্রশ্ন করার কাজে এটি ব্যবহৃত হয়।
+        </div>
+
+        <div class="example-item">
+            <span class="en-text">Whose phone is ringing?</span>
+            <span class="bn-text">কার ফোন বাজছে?</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">What time is it?</span>
+            <span class="bn-text">এখন সময় কত?</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">Which path should we take?</span>
+            <span class="bn-text">আমাদের কোন পথটি নেওয়া উচিত?</span>
+        </div>
+
+        <div class="logic-box">
+            <span class="logic-label">Explanation:</span>
+            যখন আমরা কোনো নির্দিষ্ট বিষয় বা বস্তু সম্পর্কে সরাসরি প্রশ্ন করি, তখন এই শব্দগুলো ব্যবহার করি।
+            <br><strong>Common words:</strong>
+            <div class="word-tags">
+                <span class="tag">What</span> <span class="tag">Which</span> <span class="tag">Whose</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <span class="type-title">7. Distributive Adjective</span>
+        <div class="definition-box">
+            <b>Definition:</b> Distributive adjectives refer to individual members of a group.
+            <br>→ এটি কোনো গোষ্ঠীর প্রতিটি সদস্যকে আলাদা আলাদাভাবে বোঝায়।
+        </div>
+
+        <div class="example-item">
+            <span class="en-text">Every citizen must follow the law.</span>
+            <span class="bn-text">প্রত্যেক নাগরিকের আইন মানা উচিত।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">Neither road leads to the park.</span>
+            <span class="bn-text">কোনো রাস্তাই পার্কের দিকে যায়নি।</span>
+        </div>
+        <div class="example-item">
+            <span class="en-text">You can take either seat.</span>
+            <span class="bn-text">তুমি যেকোনো একটি আসন নিতে পারো।</span>
+        </div>
+
+        <div class="logic-box">
+            <span class="logic-label">Explanation:</span>
+            দলের মধ্যে থাকা প্রতিটি একক সত্তাকে আলাদা গুরুত্ব দেওয়ার জন্য এই শব্দগুলো ব্যবহৃত হয়।
+            <br><strong>Common words:</strong>
+            <div class="word-tags">
+                <span class="tag">Each</span> <span class="tag">Every</span> <span class="tag">Either</span> <span class="tag">Neither</span> <span class="tag">Any</span>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+
+</body>
+</html>
